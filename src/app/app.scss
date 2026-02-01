@@ -1,0 +1,14 @@
+body {
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.navbar .text{
+    color: #999;
+}
+
+.navbar .nav-item{
+    --bs-nav-link-color: #999;
+    --bs-nav-link-hover-color: #fff;
+    --bs-navbar-active-color: #fff;
+    --bs-nav-link-font-size: 1.25rem;
+}

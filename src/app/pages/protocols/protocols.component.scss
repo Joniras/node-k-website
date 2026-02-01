@@ -1,0 +1,109 @@
+.protocols-container {
+  font-family: 'Noto Sans', sans-serif;
+  min-height: calc(100vh - 120px);
+}
+
+
+.header-text{
+  color: #fdfdfd;
+}
+
+h1 {
+  font-family: 'Noto Sans', sans-serif;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.protocols-list {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.accordion-item {
+  background: white;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.accordion-item:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.accordion-header {
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(135deg, #eeaa45 0%, #08bcb9 100%);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: 'Noto Sans', sans-serif;
+  transition: all 0.3s ease;
+}
+
+.accordion-header:hover {
+  background: linear-gradient(135deg, #ff9a2e 0%, #06a8a8 100%);
+}
+
+.accordion-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.accordion-title strong {
+  font-size: 1.1rem;
+}
+
+.date {
+  font-size: 0.85rem;
+  opacity: 0.9;
+  font-weight: normal;
+}
+
+.accordion-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+  margin-left: 10px;
+}
+
+.accordion-icon.expanded {
+  transform: rotate(180deg);
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  background: white;
+}
+
+.accordion-content.expanded {
+  max-height: 1000px;
+}
+
+.accordion-body {
+  padding: 20px;
+  border-top: 1px solid #eee;
+}
+
+.accordion-body pre {
+  margin: 0;
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #333;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}

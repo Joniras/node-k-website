@@ -1,0 +1,26 @@
+<div class="svg-container">
+  <svg #svgCanvas viewBox="0 0 1155 1635" width="100%" height="100%">
+    <!-- Connections (lines between circles) -->
+    <g class="connections">
+      <line *ngFor="let conn of connections"
+        [attr.x1]="conn.from.x"
+        [attr.y1]="conn.from.y"
+        [attr.x2]="conn.to.x"
+        [attr.y2]="conn.to.y"
+        [attr.stroke]="getConnectionColor(conn)"
+        stroke-width="4"
+        [attr.opacity]="conn.opacity * 0.6"/>
+    </g>
+
+    <!-- Circles -->
+    <g class="circles">
+      <circle *ngFor="let circle of circles"
+        [attr.cx]="circle.x"
+        [attr.cy]="circle.y"
+        [attr.r]="circle.radius"
+        [attr.fill]="getCircleColor(circle.group)"
+        [attr.opacity]="getCircleOpacity(circle)"
+        [class.near-mouse]="isCircleNearMouse(circle)"/>
+    </g>
+  </svg>
+</div>

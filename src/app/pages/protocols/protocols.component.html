@@ -1,0 +1,29 @@
+<div class="protocols-container py-5">
+  <div class="container">
+    <h1 class="text-center mb-5 header-text">Meeting Protocols</h1>
+    
+    <div class="protocols-list">
+      <div *ngFor="let protocol of protocols; let i = index" class="accordion-item">
+        <button 
+          class="accordion-header"
+          (click)="toggleAccordion(i)"
+          [attr.aria-expanded]="isExpanded(i)">
+          <span class="accordion-title">
+            <strong>{{ protocol.eventName }}</strong>
+            <small class="date">{{ protocol.date | date: 'MMM d, yyyy' }}</small>
+          </span>
+          <span class="accordion-icon" [class.expanded]="isExpanded(i)">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </span>
+        </button>
+        <div class="accordion-content" [class.expanded]="isExpanded(i)">
+          <div class="accordion-body">
+            <pre>{{ protocol.content }}</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

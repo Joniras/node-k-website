@@ -1,0 +1,21 @@
+# robots.txt for Node-K Hackerspace
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Specific rules for common crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Disallow admin or private areas if you add them later
+# Disallow: /admin/
+# Disallow: /private/
+
+# Crawl delay (optional - time in seconds between requests)
+# Crawl-delay: 1
+
+# Point crawlers to sitemap
+Sitemap: https://node-k.at/sitemap.xml
